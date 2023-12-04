@@ -8,4 +8,6 @@ Filmi põhitegelastele on pühendatud eraldi sektsioon alalehe lõpus, kus suure
 
 Navigeerimine veebilehel on mugavaks tehtud tänu intuitiivsetele noolenuppudele iga lehe lõpus, mis võimaldavad sujuvalt liikuda ühelt lehelt teisele. Alustades Guy Ritchie kirjelduse lehelt, saab külastaja suunduda "Sherlock Holmes'i" filmilehele, sealt edasi "Sherlock Holmes: Varjude Mängule", seejärel "Aladdini" ja "Tugeva Seljataguse" filmilehtedele, ning lõpuks ringiga tagasi Guy Ritchie lehele.
 
+Lisaks põnevale sisule on veebilehel ka funktsionaalne disainielement, mis muudab navigeerimise veelgi mugavamaks. Veebilehe paremas servas on nupp, millele vajutades avaneb küljepaneel. See paneel sisaldab linke kõikidele selle veebilehe lehekülgedele, pakkudes külastajatele kiiret ja lihtsat juurdepääsu kogu veebilehe sisule. See lisab kasutajakogemusele mugavust ja efektiivsust, võimaldades hõlpsasti leida ja liikuda erinevate lehekülgede vahel ilma, et peaks tagasi põhilehele pöörduma.
+
 Selle veebilehe autoriteks on Hannes Jaakson, Kauri Ilves ja Jaakob-Jaan Avvo, kes on loonud selle kui osa Tartu Ülikooli kursuse "Sissejuhatus erialasse" raames, sellele on viidatud pealehe lõpus.
